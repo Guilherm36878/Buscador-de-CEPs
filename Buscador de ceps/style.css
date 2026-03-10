@@ -1,0 +1,65 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap");
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Roboto", sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  background: white;
+}
+
+header{
+  text-align:center;
+  font-size:22px;
+  background:rgb(43,66,127);
+  color:white;
+  padding:25px;
+}
+
+main{
+  width:90%;
+  max-width:900px;
+  margin:40px auto;
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.formSearch{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  margin-bottom:30px;
+}
+
+.formSearch input{
+  padding:10px;
+  border-radius:8px;
+  border:1px solid #ccc;
+  width:250px;
+}
+
+.formSearch button{
+  padding:10px 15px;
+  border:none;
+  border-radius:8px;
+  background:rgb(43,66,127);
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+footer{
+  background:rgb(43,66,127);
+  color:white;
+  text-align:center;
+  padding:20px;
+  margin-top:auto;
+}
